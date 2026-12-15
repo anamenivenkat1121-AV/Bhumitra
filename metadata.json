@@ -1,0 +1,12 @@
+{
+  "name": "BhuMitra 2.0",
+  "description": "Your AI Farming Companion for Indian Farmers",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
